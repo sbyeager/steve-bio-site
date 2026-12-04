@@ -474,3 +474,20 @@ address {
 
   body { font-size: 1.05rem; }
 }
+
+/* Lists for service, publications, speaking */
+.item-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.item-list li {
+  border-left: 2px solid var(--gold);
+  padding: 0.1rem 0 0.1rem 1rem;
+  max-width: 46rem;
+}
+
+.item-list strong { color: var(--navy); }
